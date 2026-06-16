@@ -1,0 +1,15 @@
+{
+  "apis": [
+    {
+      "method":"GET",
+      "path":"/user/{id}",
+      "entity":"users"
+    },
+
+    {
+      "method":"GET",
+      "path":"/employee/{id}",
+      "entity":"employees"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+    "employees": {
+        "100": {
+            "department": "Engineering",
+            "salary": 5000
+        }
+    },
+    "users": {
+        "1": {
+            "age": 30,
+            "name": "John"
+        },
+        "2": {
+            "age": 28,
+            "name": "Alice"
+        },
+        "3": {
+            "age": 23,
+            "id": "3",
+            "name": "Aditya"
+        },
+        "4": {
+            "age": 24,
+            "id": "4",
+            "name": "Yudhan"
+        }
+    }
+}
