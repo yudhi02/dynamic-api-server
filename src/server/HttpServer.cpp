@@ -16,7 +16,7 @@ void HttpServer::start()
     // GET WHOLE USER 
     //--------------------------------------------------
 
-    CROW_ROUTE(app,"/user")
+    CROW_ROUTE(app,"/users")
 
     ([&]()
     {
