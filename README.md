@@ -1,3 +1,90 @@
+# Dependencies
+
+This project uses the following libraries and tools.
+
+## System Requirements
+
+- Ubuntu 22.04+ (recommended)
+- GCC 11+ (or Clang 14+)
+- CMake 3.16+
+- Make
+
+Check installed versions:
+
+```bash
+g++ --version
+cmake --version
+make --version
+```
+
+---
+
+## Required Packages
+
+Install the required packages:
+
+```bash
+sudo apt update
+
+sudo apt install -y \
+build-essential \
+cmake \
+git \
+nlohmann-json3-dev \
+libasio-dev
+```
+
+---
+
+### nlohmann/json
+
+Used for JSON parsing and serialization.
+
+Installed via:
+
+```bash
+sudo apt install nlohmann-json3-dev
+```
+### Asio
+
+Used internally by Crow.
+
+Installed via:
+
+```bash
+sudo apt install libasio-dev
+```
+
+---
+
+## Verify Installation
+
+```bash
+g++ --version
+
+cmake --version
+
+pkg-config --modversion nlohmann_json
+```
+
+Verify Asio:
+
+```bash
+ls /usr/include/asio.hpp
+```
+
+Verify Crow:
+
+```bash
+ls third_party/Crow/include/crow.h
+```
+
+Expected output:
+
+```text
+third_party/Crow/include/crow.h
+```
+
 # Build and Run
 
 ## Create build directory
@@ -28,12 +115,6 @@ From the project root:
 ./build/dynamic_api_server
 ```
 
-or, if you are already inside the `build` directory:
-
-```bash
-./dynamic_api_server
-```
-
 The server will start on:
 
 ```text
@@ -57,7 +138,7 @@ curl localhost:8080/health
 ### Get all users
 
 ```bash
-curl localhost:8080/users
+curl localhost:8080/user
 ```
 
 ### Get a user
