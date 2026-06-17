@@ -3,6 +3,7 @@
 ## Create build directory
 
 ```bash
+cd dynamic-api-server
 mkdir build
 cd build
 ```
